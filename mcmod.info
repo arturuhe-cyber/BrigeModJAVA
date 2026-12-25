@@ -1,0 +1,14 @@
+[
+  {
+    "modid": "bridgemod",
+    "name": "Bridge Mod by AcLoTeL",
+    "description": "Client-side bridging helper for Minecraft Forge 1.8.9.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["AcLoTeL"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
